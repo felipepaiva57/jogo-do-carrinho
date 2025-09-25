@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Jogo do Carrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+        <div id="gameOver" class="overlay hidden">
+            <p id="scoreText">Pontuação: 0</p>
+            <button id="restartBtn">Reiniciar</button>
+    </div>
+
+        <div class="instructions">
+            <p>Use as as setas esquerda - direita para remover. Evite os carros vermelhos!</p>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
